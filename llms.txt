@@ -1,0 +1,36 @@
+# 誊录 Tenglu
+
+> 誊录 — community preservation fork of zerox (legacy-compatibility maintenance)
+
+## About
+
+- Upstream project: https://github.com/getomni-ai/zerox
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- assets/
+- docs/
+- examples/
+- node-zerox/
+- py_zerox/
+- shared/
+
+## Key files
+- .editorconfig
+- .gitignore
+- .npmignore
+- .pre-commit-config.yaml
+- ACKNOWLEDGMENTS.md
+- LICENSE
+- MANIFEST.in
+- Makefile
+- NOTICE
+- README.md
